@@ -4,7 +4,8 @@
 ## 先生（学級委員）用
 
 [**座席表**](https://neguchi-smm2.github.io/ChangingSeats_teacher)を使用します。教室のスクリーンにPCを接続して大画面表示してください。<br>
-席替え用のQRコードは[**QRコード1**](https://neguchi-smm2.github.io/ChangingSeats_teacher/pictures/qr_page_1.png)と[**QRコード2**](https://neguchi-smm2.github.io/ChangingSeats_teacher/pictures/qr_page_2.png)からコピーしてください。<br><br>
+席替え用のQRコードは[**QRコード表1**](https://neguchi-smm2.github.io/ChangingSeats_teacher/pictures/qr_page_1.png)と[**QRコード表2**](https://neguchi-smm2.github.io/ChangingSeats_teacher/pictures/qr_page_2.png)からコピーしてください。<br>
+QRコードは左上から座席番号1,2,3...と並んでいて、QRコード表1は1から24番、2は25から48番になっています。<br><br>
 **学年と番号**を選択し、**表示**ボタンを押すと座席が表示されます。<br>
 **座席**をクリックすると**その席のデータを削除**できます。<br>
 **最新鋭の全席リセットシステム**をクリックすると**すべての席をリセット**できます。<br><br>
